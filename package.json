@@ -7,9 +7,9 @@
     "demos": "demos"
   },
   "scripts": {
-    "start": "NODE_ENV=development node server.js",
+    "start": "node init && NODE_ENV=development node server.js",
     "lint": "eslint src demos",
-    "build-demos": "NODE_ENV=production webpack -p",
+    "build-demos": "node init && NODE_ENV=production webpack -p",
     "prerelease": "babel src --out-dir lib && NODE_ENV=production webpack --config webpack.prod.config.js"
   },
   "repository": {
